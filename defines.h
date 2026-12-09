@@ -1,0 +1,11 @@
+#define WRITEBYTE(WORD,STARTBIT,BYTE)\
+        WORD=((WORD&~(0xFF<<STARTBIT))|\
+              (BYTE<<STARTBIT))
+#define READBIT(WORD,BIT)((WORD>>BIT)&1)
+#define SETBIT(WORD,BIT) WORD|=1<<BIT
+#define WRITENIBBLE(WORD,STARTBIT,NIBBLE)\
+        WORD=((WORD&~(0xF<<STARTBIT))|\
+              ((NIBBLE&0xF)<<STARTBIT))
+#define READNIBBLE(WORD,STARTBIT)\
+        ((WORD>>STARTBIT)&0xF)
+				
