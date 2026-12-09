@@ -48,13 +48,13 @@ The following table describes the interfacing between the LPC2148 microcontrolle
 |---|---|---|
 | LDR Sensor | P0.28 (AD1.1) | Analog input |
 | LCD Data Lines | P0.8 – P0.15 | D0–D7 |
-| LCD RS | P0.17 | Register Select |
-| LCD EN | P0.18 | Enable |
-| LCD RW | P0.19 | Read/Write |
+| LCD RS | P0.4 | Register Select |
+| LCD EN | P0.5 | Enable |
+| LCD RW | P0.6 | Read/Write |
 | Keypad Rows | P1.16 – P1.19 | Output |
 | Keypad Columns | P1.20 – P1.23 | Input |
 | External Interrupt | P0.14 (EINT0) | Interrupt input |
-| Streetlight LED | P0.0 | Active HIGH output |
+| Streetlight LED | P1.27 | Active HIGH output |
 | RTC | Internal RTC | Time and Date |
 
 Note: The streetlight LED uses active-low logic:
@@ -103,23 +103,21 @@ The RTC uses the LPC2148 internal RTC peripheral and does not require separate e
 
 | File | Description |
 |---|---|
-| `main.c` | Main application |
-| `adc.c` / `adc.h` | ADC configuration and reading |
-| `adc_defines.h` | ADC-related macro definitions |
-| `ldr.c` / `ldr.h` | LDR sensor interfacing |
-| `ldr_lcd.c` / `ldr_lcd.h` | Displaying LDR sensor readings and illumination status on the LCD |
-| `lcd.c` / `lcd.h` | LCD interfacing |
-| `lcd_defines.h` | LCD-related macro definitions |
-| `kpm.c` / `kpm.h` | Keypad interfacing |
-| `kpm_defines.h` | Keypad-related macro definitions |
-| `rtc.c` / `rtc.h` | RTC operations |
-| `menu.c` / `menu.h` | Menu handling |
-| `switching.c` / `switching.h` | Streetlight switching |
-| `interrupt.c` / `interrupt.h` | External interrupt handling |
+| `Main.c` | Main application and overall system control |
+| `ADC.c` / `ADC.h` | ADC configuration and analog value reading |
+| `ADC_defines.h` | ADC-related macro definitions |
 | `delay.c` / `delay.h` | Delay functions |
+| `INT.c` / `INT.h` | External interrupt handling |
+| `KPM.c` / `KPM.h` | Keypad interfacing and key scanning |
+| `KPM_defines.h` | Keypad-related macro definitions |
+| `LCD.c` / `LCD.h` | LCD interfacing and display operations |
+| `LCD_defines.h` | LCD-related macro definitions |
+| `LED.c` / `LED.h` | Streetlight LED control |
+| `Menu.c` / `Menu.h` | Menu handling and configuration |
+| `RTC.c` / `RTC.h` | RTC operations and time/date management |
+| `RTCedit.c` / `RTCedit.h` | RTC time, date and streetlight schedule editing |
 | `defines.h` | Common macro definitions |
 | `types.h` | User-defined data type definitions |
-
 ## 9. How to Run
 
 1. Download or clone this repository.
