@@ -131,7 +131,10 @@ The RTC uses the LPC2148 internal RTC peripheral and does not require separate e
 9. Use the keypad to configure the streetlight ON and OFF timings.
 10. Verify the automatic streetlight operation based on the configured time and environmental illumination.
 
+## 10. Project Diagrams and Hardware Outputs
+### 10.1 System Block Diagram
 
+![System Block Diagram](block_diagram.png)
  ## 11. Applications
 
 - Automatic streetlight control in residential areas.
