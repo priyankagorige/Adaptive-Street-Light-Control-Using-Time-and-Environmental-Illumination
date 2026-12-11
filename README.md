@@ -135,9 +135,14 @@ The RTC uses the LPC2148 internal RTC peripheral and does not require separate e
 ### 10.1 System Block Diagram
 
 ![System Block Diagram](block_diagram.png)
+
 ### 10.2 Proteus Simulation
 
 ![Proteus Simulation](Proteus%20Simulation.jpeg)
+
+### 10.3 RTC Display
+
+![RTC Display](RTC%20Display.jpeg)
 
  ## 11. Applications
 
